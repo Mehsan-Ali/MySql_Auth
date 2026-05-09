@@ -4,6 +4,8 @@ const userTableQuery = `CREATE TABLE IF NOT EXISTS users(
             id int primary key auto_increment,
             name varchar(100) not null,
             email varchar(100) not null unique,
+            mobile varchar(15) ,
+            password varchar(255) not null,
             created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
         )`;
 const postTableQuery = `CREATE TABLE IF NOT EXISTS post(
